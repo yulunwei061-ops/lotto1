@@ -45,7 +45,7 @@ fun Play(name: String, modifier: Modifier = Modifier) {
         Button(
             onClick = { lucky = (1..100).random() }
         ) {
-            Text("重新產生樂透碼 ")
+            Text("重新產生樂透碼  ")
         }
     }
 
