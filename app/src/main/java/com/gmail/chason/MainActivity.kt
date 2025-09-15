@@ -56,7 +56,7 @@ fun Play(modifier: Modifier = Modifier) {
                 lucky = (1..100).random()
             }
         ) {
-            Text("重新產生樂透碼")
+            Text("重新產生樂透碼 ")
         }
     }
 }
