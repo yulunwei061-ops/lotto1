@@ -1,6 +1,8 @@
 package com.gmail.chason
 
 import android.os.Bundle
+import android.view.MotionEvent
+import android.widget.Toast
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
@@ -34,6 +36,13 @@ class MainActivity : ComponentActivity() {
                 }
             }
         }
+    }
+
+    override fun onTouchEvent(event: MotionEvent?): Boolean {
+        if (event?.action == MotionEvent.ACTION_DOWN) {
+            Toast.makeText(this, "螢幕觸控", Toast.LENGTH_SHORT).show()
+        }
+        return super.onTouchEvent(event)
     }
 }
 
